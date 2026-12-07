@@ -1,0 +1,50 @@
+# MoodVision - Installation Guide
+
+
+### خطوات تشغيل النظام
+
+1. تثبيت برنامج XAMPP أو أي خادم محلي آخر.
+2. إنشاء قاعدة بيانات باسم:
+moodvision
+
+3. استيراد ملف قاعدة البيانات:
+moodvision.sql
+
+4. تثبيت لغة Python إذا لم تكن مثبتة مسبقًا.
+
+5. تثبيت مكتبات Python المطلوبة:
+py -m pip install ultralytics
+py -m pip install torch torchvision pillow numpy
+
+
+6. نسخ مجلد المشروع إلى المسار:
+xampp/htdocs/
+
+7. تشغيل النظام من خلال الرابط:
+http://localhost/moodvision
+
+
+=-------------------------------------=
+
+### System Installation Steps
+
+1. Install XAMPP or any local web server.
+2. Create a MySQL database named:
+moodvision
+
+3. Import the database file:
+moodvision.sql
+
+4. Install Python if it is not already installed.
+
+5. Install the required Python libraries:
+py -m pip install ultralytics
+py -m pip install torch torchvision pillow numpy
+
+6. Copy the project folder to:
+xampp/htdocs/
+
+
+7. Run the system using:
+http://localhost/moodvision
+

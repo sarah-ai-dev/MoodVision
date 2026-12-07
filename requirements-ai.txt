@@ -1,0 +1,12 @@
+# Install only the backend you use.
+# YOLO inference:
+ultralytics
+pillow
+numpy
+
+# Optional PyTorch inference:
+# torch
+# torchvision
+
+# Optional TensorFlow/Keras inference:
+# tensorflow

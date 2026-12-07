@@ -1,0 +1,36 @@
+# Local configuration / secrets
+.env
+.env.*
+!.env.example
+config.local.php
+
+# User uploads and runtime files
+uploads/drawings/
+uploads/settings/
+backend/uploads/
+*.log
+*.tmp
+
+# Model checkpoints and generated model artifacts
+*.pt
+*.pth
+*.keras
+*.h5
+*.onnx
+*.engine
+runs/
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
